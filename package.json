@@ -1,0 +1,30 @@
+{
+  "name": "@fgrreloaded/neutral-utils",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.mjs",
+	"repository": "https://github.com/fgrreloaded/neutral-utils",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.mts",
+      "import": "./dist/index.mjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsdown",
+    "dev": "tsdown --watch",
+    "check-types": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "dependencies": {
+		"zod": "^4.1.13"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsdown": "^0.20.1",
+    "typescript": "^5"
+  }
+}
