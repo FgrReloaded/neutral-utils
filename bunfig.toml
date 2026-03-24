@@ -1,3 +1,0 @@
-[install.scopes."@owner"]
-url = "https://npm.pkg.github.com"
-token = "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"  # Env var
