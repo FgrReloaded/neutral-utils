@@ -12,3 +12,7 @@ export function hashObject(obj: Record<string, unknown>): string {
 	const sorted = JSON.stringify(obj, Object.keys(obj).sort());
 	return sha256(sorted);
 }
+
+export const newHashFunction = (input: string): string => {
+	return createHash("sha256").update(input).digest("hex");
+}
