@@ -11,3 +11,7 @@ export const newFeature = () => {
 export const newFeature2 = () => {
 	return "new feature 2";
 };
+
+export const newFeatureStaticTrunk = () => {
+	return "new feature static trunk";
+};
