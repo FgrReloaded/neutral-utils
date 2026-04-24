@@ -15,3 +15,7 @@ export const newFeature2 = () => {
 export const newFeatureStaticTrunk = () => {
 	return "new feature static trunk";
 };
+
+export const tryAgain = () => {
+	return "try again";
+};
