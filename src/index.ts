@@ -7,3 +7,7 @@ export { debounce, throttle } from "./debounce.js";
 export const newFeature = () => {
 	return "new feature";
 };
+
+export const newFeature2 = () => {
+	return "new feature 2";
+};
