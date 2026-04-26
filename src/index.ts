@@ -19,3 +19,7 @@ export const newFeatureStaticTrunk = () => {
 export const tryAgain = () => {
 	return "try again";
 };
+
+export const tryAgain2 = () => {
+	return "try again 2";
+};
